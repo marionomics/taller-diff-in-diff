@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_njmin_check",
+  "source_file": "data/njmin/check.sas",
+  "source_blob_sha": "7881ad6f2932fc011bbb5ecbbf2bf0f9224d8fb3",
+  "source_commit": "a3559ad77ec2078a3084e0624a6a32b82b883d92",
+  "notes": "Card & Krueger (1994) NJ minimum wage DiD study: reads NJ-PA fast-food survey (public.dat), builds employment/wage change vars, PROC FREQ/MEANS/SORT/PRINT/REG replicating original tables. Adapted: legacy CMS 'CMS FI IN DISK...' + INFILE IN swapped for INFILE DATALINES with a 30-row sample (incl. 2 closed stores) of the repo's own data/njmin/public.dat; COMMENT statement rewritten as a '*' comment (COMMENT stmt not yet parsed by Jenner -- filed as regression test). All PROC logic, variable derivations, and MODEL specs unchanged from the original script."
+}

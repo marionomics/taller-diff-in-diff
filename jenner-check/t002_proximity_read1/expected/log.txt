@@ -1,0 +1,65 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA one
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote one (30 rows, 62 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC CORR data=one
+
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC REG data=one
+
+NOTE: PROC REG: processed 4 job(s) in batch
+NOTE: Model is not full rank for model MODEL1. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   f7 = 0
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: Model is not full rank for model MODEL3. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   smsa66r = Intercept
+NOTE:   reg663 = 0
+NOTE:   reg664 = 0
+NOTE:   reg665 = 0
+NOTE:   reg666 = 0
+NOTE:   reg667 = 0
+NOTE:   reg668 = 0
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: Model is not full rank for model MODEL4. Estimates for the following parameters are set to 0 and their degrees of freedom reported as 0:
+NOTE:   smsa66r = Intercept
+NOTE:   reg663 = 0
+NOTE:   reg664 = 0
+NOTE:   reg665 = 0
+NOTE:   reg666 = 0
+NOTE:   reg667 = 0
+NOTE:   reg668 = 0
+NOTE:   f7 = 0
+NOTE:   f8 = Intercept - 1 * nodaded - 1 * f1 - 1 * f2 - 1 * f3 - 1 * f5 - 1 * f6
+NOTE:   momdad14 = Intercept - 1 * black + nomomed - 1 * f4
+NOTE:   sinmom14 = black - 1 * nomomed + f4
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: PROC REG ODS Graphics generated.

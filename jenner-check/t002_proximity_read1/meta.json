@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proximity_read1",
+  "source_file": "data/proximity/read1.sas",
+  "source_blob_sha": "b764ffd9e6202544aa5327c5bbaaa9ae3f5725ea",
+  "source_commit": "a3559ad77ec2078a3084e0624a6a32b82b883d92",
+  "notes": "Card (1995) NLS college-proximity study: reads the NLS young-men cross-section, derives potential-experience and family-education dummy variables, then PROC MEANS/CORR/FREQ and two PROC REG blocks (schooling-on-family-background and wage models) replicating the original tables. Adapted: INFILE pointed at a placeholder path left blank by the author ('put full address of file here'); swapped for INFILE DATALINES with a 30-row sample of the repo's own data/proximity/nls.dat. All variable derivations and MODEL specs unchanged."
+}
